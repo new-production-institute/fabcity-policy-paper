@@ -14,7 +14,7 @@ Hamburg ist 2019 als erste deutsche Stadt dem globalen Fab-City-Netzwerk beigetr
 
 | Nr. | Empfehlung | Federführung | Seite |
 |---|---|---|---|
-| | **Wirkungsmessung und Daten** | | |
+| **Wirkungsmessung und Daten** | | | |
 | E1 | Monitoring für urbane Produktion und Stoffkreisläufe aufbauen | BUKEA | 30 |
 | | **Kreislauffähige, dezentrale Produktion und lokale Wertschöpfung** | | |
 | E2 | Circular Hub Hamburg mit Mikrofabrik als langfristigen Produktionsort schaffen | BUKEA | 31 |
